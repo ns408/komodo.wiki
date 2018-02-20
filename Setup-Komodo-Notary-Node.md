@@ -15,6 +15,12 @@ Komodo currently only works on Linux. To setup Komodo Notary Node be sure you ha
  - Disk: 500GB SSD
  - Bandwidth: 100Mbps
 
+### Bare minimum Hardware - only for testing this setup
+
+- CPU: Intel Core i7
+- RAM: 4GB
+- Disk: 250GB
+
 ## Operating System
 
 Ubuntu x64 - *14.04* or *16.04* minimal installation with Openssh server.
@@ -46,14 +52,17 @@ Example:
 
 Log in as the user you made earlier (ssh user@ip_address_of_server)
 
+## Upgrade your Ubuntu:
+
 ```
-sudo apt-get update
-sudo apt-get upgrade (and say Y when it wants to upgrade stuff)
+sudo apt-get -y update
+sudo apt-get -y upgrade
 ```
 
-The following packages are needed:
+## Install pre-requisites
+
 ```
-sudo apt-get install build-essential pkg-config libc6-dev m4 \
+sudo apt-get -y install build-essential pkg-config libc6-dev m4 \
 		g++-multilib autoconf libtool ncurses-dev unzip git python \
 		zlib1g-dev wget bsdmainutils automake libboost-all-dev \
 		libssl-dev libprotobuf-dev protobuf-compiler libqt4-dev \
@@ -61,6 +70,7 @@ sudo apt-get install build-essential pkg-config libc6-dev m4 \
 		curl libcurl4-gnutls-dev cmake clang
 ```
 
+## Install Li
 Something else needs to be done. Libnanomsg needs to be installed. For Ubuntu 14.04 you need to install it yourself. 
 
 ```
@@ -407,4 +417,4 @@ We are done! If you have given the btcpubkey to James and he has added it to the
         Rule nr.1, if you do not see any ERROR's, let it run. James is busy with debugging the code. Do you see warnings, then let it run. If you don't trust it, restart it again.
 
 - My Iguana process gets killed by a buffer overflow error. Do i have to start over again?
-        No, just go to ~/SuperNET and do a git pull. 
+        No, just go to ~/Supernet and do a git pull. 
