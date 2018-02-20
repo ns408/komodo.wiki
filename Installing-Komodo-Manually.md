@@ -43,6 +43,8 @@ sudo ldconfig
 
 #### Or the following for 16.04
 ```shell
+sudo chown `whoami`. /usr/local/src
+cd /usr/local/src
 git clone https://github.com/nanomsg/nanomsg
 cd nanomsg
 cmake .
